@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portafolio personal de [selena]. Proyecto en html">
+    <meta name="keywords" content="HTML5, Portafolio>
+    <title>Portafolio de Evaluación</title>
+</head>
+<body>
+    <header>
+        <h1>[selena] - Portafolio_html</h1>
+        <nav>
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#blog">Blog</a></li>
+                <li><a href="#multimedia">Multimedia</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="inicio">
+            <h2>bienvenidos a mi portafolio</h2>
+            <p>Soy una desarrolladora de HTML5</p>
+        </section>
+
+        <section id="blog">
+            <h2>Mi Blog</h2>
+            <section> <article>
+                    <h3>Dominando las Etiquetas Semánticas</h3>
+                    <img src="html_semantic.png" alt="Diagrama de etiquetas semánticas de HTML" width="150">
+                    <p>Las etiquetas `<header>`, `<main>` y `<footer>` son clave para el SEO.</p>
+                </article>
+            </section>
+            
+            <aside>
+                <h4>Recursos Útiles</h4>
+                <ul>
+                    <li><a href="#">Guía de Git</a></li>
+                    <li><a href="#">Mejores prácticas de código</a></li>
+                </ul>
+            </aside>
+        </section>
+
+        <section id="multimedia">
+            <h2>Proyectos en Multimedia</h2>
+            
+            <h3>Demo de Proyecto</h3>
+            <video controls width="320" height="240">
+                <source src="proyecto_demo.mp4" type="video/mp4">
+                Tu navegador no soporta el elemento de video.
+            </video>
+            
+            <h3>Muestra de Audio</h3>
+            <audio controls>
+                <source src="fondo_musica.mp3" type="audio/mp3">
+                Tu navegador no soporta el elemento de audio.
+            </audio>
+        </section>
+
+        <section id="servicios">
+            <h2>Servicios Profesionales</h2>
+            
+            <table>
+                <thead>
+                    <tr>
+                        <th>Servicio</th>
+                        <th>Detalle</th>
+                        <th>Costo Estimado</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Diseño Web Estático</td>
+                        <td>Página de una sola vista con HTML.</td>
+                        <td>$150</td>
+                    </tr>
+                    <tr>
+                        <td>Asesoría Git</td>
+                        <td>Configuración y flujo de trabajo.</td>
+                        <td>$50</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h3>Pedidos Pendientes</h3>
+            <ul id="carro-compras">
+                <li>Diseño Web Estático (x1)</li>
+                <li>Asesoría Git (x1)</li>
+                <li>Total: $200</li>
+            </ul>
+        </section>
+    </main>
+    
+    <section id="contacto">
+        <h2>Contáctame</h2>
+        <form action="#" method="POST">
+            <p>
+                <label for="nombre">Nombre:</label><br>
+                <input type="text" id="nombre" name="nombre" required>
+            </p>
+            <p>
+                <label for="email">Correo Electrónico:</label><br>
+                <input type="email" id="email" name="email" required>
+            </p>
+            <p>
+                <label for="mensaje">Mensaje:</label><br>
+                <textarea id="mensaje" name="mensaje" rows="4" required></textarea>
+            </p>
+            <button type="submit">Enviar Mensaje</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Mi Portafolio_html</p>
+    </footer>
+    </body>
+</html>
